@@ -1,0 +1,16 @@
+# Ignore IDE files
+.idea/
+*.user
+*.suo
+*.vscode/
+
+# Ignore build outputs
+*.exe
+*.out
+*.o
+cmake-build-*/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
